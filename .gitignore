@@ -1,0 +1,39 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# Environment configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Testing and linting
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Local files
+*.log
+.DS_Store
+Thumbs.db
+experiments/ai4i/artifacts/*.joblib
+data/raw/ai4i2020.csv
+data/processed/ai4i/train.csv
+data/processed/ai4i/test.csv
